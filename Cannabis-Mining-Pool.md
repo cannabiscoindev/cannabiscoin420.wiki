@@ -1,0 +1,1 @@
+Hello all CAnnabis Coin lover start mining Cannabis with us http://s1.altcoinix.com/cann/public/ low fee in our mining pool.
